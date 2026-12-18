@@ -428,7 +428,7 @@ You can also run `analysis.sql` directly in **VS Code (mssql extension)** or **S
 <br><br>
 
 🔗 GitHub: <i>[https://github.com/eshaal22/eshaal22]</i><br>
-🔗 LinkedIn: <i>[linkedin.com/in/eshaal-atif-48a9b12b6/]</i>
+🔗 LinkedIn: <i>[linkedin.com/in/eshaal-atif-48a9b12b6]</i>
 
 <br>
 </td>
