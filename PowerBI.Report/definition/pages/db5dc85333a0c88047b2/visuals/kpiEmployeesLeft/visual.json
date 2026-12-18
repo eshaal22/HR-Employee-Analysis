@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "kpiEmployeesLeft",
+  "position": {
+    "x": 610.43269870856079,
+    "y": 19.938756490480632,
+    "z": 1001,
+    "height": 110.43003594727733,
+    "width": 309.81760085208361,
+    "tabOrder": 600
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Employees"
+                    }
+                  },
+                  "Property": "Employees Left"
+                }
+              },
+              "queryRef": "Employees.Employees Left",
+              "nativeQueryRef": "Employees Left"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

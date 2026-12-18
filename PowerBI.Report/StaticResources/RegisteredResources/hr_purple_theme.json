@@ -1,0 +1,104 @@
+{
+  "name": "HR Purple SaaS",
+  "dataColors": [
+    "#7C3AED",
+    "#EC4899",
+    "#C4B5FD",
+    "#4C1D95",
+    "#F9A8D4",
+    "#A78BFA",
+    "#DB2777",
+    "#DDD6FE"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2E1065",
+  "tableAccent": "#7C3AED",
+  "good": "#7C3AED",
+  "neutral": "#C4B5FD",
+  "bad": "#EC4899",
+  "maximum": "#4C1D95",
+  "center": "#A78BFA",
+  "minimum": "#EDE9FE",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2E1065"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2E1065"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#4C1D95"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#6B7280"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F3FF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E9E3FF"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "preset": "BottomRight"
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#2E1065"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}
